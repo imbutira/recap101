@@ -1,0 +1,23 @@
+.page-container{
+    display: flex;
+    align-items: center;
+}
+   .profile-card{
+    padding: 30px;
+    border-width: 30px;
+    border-style: dashed;
+    border-color: burlywood;
+
+   }
+
+   .stats-container{
+    display: flex;
+    justify-content: space-evenly;
+   }
+
+   .avatar{
+    height: 50px;
+    width: 50px;
+    background-color: darkgrey;
+    border-radius: 50%;
+   }
